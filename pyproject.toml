@@ -1,0 +1,28 @@
+[project]
+name = "coursework-ru-tts"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "huggingface-hub",
+    "matplotlib",
+    "num2words==0.5.14",
+    "numpy",
+    "omnivoice[tn]==0.2.1",
+    "russian-tts-normalization==1.0.2",
+    "soundfile",
+    "torch==2.8.0",
+    "torchaudio==2.8.0",
+]
+
+[dependency-groups]
+notebook = ["ipykernel", "nbclient", "matplotlib", "num2words==0.5.14", "pandas"]
+xtts = ["coqui-tts==0.28.0", "six"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchaudio = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

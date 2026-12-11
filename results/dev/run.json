@@ -1,0 +1,14 @@
+{
+  "split": "dev",
+  "example_count": 12,
+  "seed": 42,
+  "device": "cuda:0",
+  "num_step": 32,
+  "omnivoice": "0.2.1",
+  "omnivoice_revision": "c5fdb5ccb189668d56333f77ba2629f4cd7535f4",
+  "dataset_sha256": "208c1761e0a97fc1123355fac3d0ae5813ea79e23ee519e8a3938d29484b3ed1",
+  "asr_model": "gigaam-v3-rnnt-q8_0.gguf",
+  "asr_sha256": "f5db4e0c77f93ea0eaeae4c901feab5fc50b80b9713eb860a4b4cadbebb11de1",
+  "reference_sha256": "b0aca9dea8ca51433c65a339773e72a1ddd5b42c6f33b178087422a576382bef",
+  "voice": "synthetic_reference"
+}

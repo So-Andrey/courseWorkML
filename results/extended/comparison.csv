@@ -1,0 +1,5 @@
+engine,variant,examples,text_matches,audio_matches,text_only,audio_only,fixed_vs_raw,broken_vs_raw
+omni,external,48,42,44,1,3,12,1
+omni,context,48,48,46,2,0,14,1
+xtts,external,48,42,45,0,3,39,0
+xtts,context,48,48,46,2,0,41,1

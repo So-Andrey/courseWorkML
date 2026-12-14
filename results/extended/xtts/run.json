@@ -1,0 +1,13 @@
+{
+  "engine": "xtts",
+  "split": "test",
+  "examples": 48,
+  "dataset_sha256": "c9be583be8bf3ef82543c88b776656029f1059d53aeffbd40d1e6e7c77e54967",
+  "external": "1.0.2",
+  "coqui-tts": "0.28.0",
+  "checkpoint_sha256": "3077a05b879ba5c2bcf336a0cca4ffb493f97980fd1d61f8ab6ee0e6d6f56c9a",
+  "seed": 42,
+  "device": "cuda:0",
+  "reference_sha256": "b0aca9dea8ca51433c65a339773e72a1ddd5b42c6f33b178087422a576382bef",
+  "asr_sha256": "f5db4e0c77f93ea0eaeae4c901feab5fc50b80b9713eb860a4b4cadbebb11de1"
+}

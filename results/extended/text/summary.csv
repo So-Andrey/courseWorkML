@@ -1,0 +1,16 @@
+category,variant,correct,total,match_rate
+all,original_rules,0,48,0.0
+all,external,42,48,0.875
+all,context,48,48,1.0
+range,original_rules,0,12,0.0
+range,external,12,12,1.0
+range,context,12,12,1.0
+since,original_rules,0,12,0.0
+since,external,12,12,1.0
+since,context,12,12,1.0
+with,original_rules,0,12,0.0
+with,external,12,12,1.0
+with,context,12,12,1.0
+year,original_rules,0,12,0.0
+year,external,6,12,0.5
+year,context,12,12,1.0

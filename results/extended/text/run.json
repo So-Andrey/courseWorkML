@@ -1,0 +1,7 @@
+{
+  "engine": "text",
+  "split": "test",
+  "examples": 48,
+  "dataset_sha256": "c9be583be8bf3ef82543c88b776656029f1059d53aeffbd40d1e6e7c77e54967",
+  "external": "1.0.2"
+}

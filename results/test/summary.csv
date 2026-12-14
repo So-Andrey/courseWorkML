@@ -1,0 +1,10 @@
+category,variant,correct,total,match_rate,fixed_vs_raw,broken_vs_raw,fixed_vs_builtin,broken_vs_builtin
+all,raw,38,48,0.791667,0,0,37,0
+all,builtin,1,48,0.020833,0,37,0,0
+all,context,47,48,0.979167,9,0,46,0
+date,raw,17,24,0.708333,0,0,17,0
+date,builtin,0,24,0.0,0,17,0,0
+date,context,24,24,1.0,7,0,24,0
+quantity,raw,21,24,0.875,0,0,20,0
+quantity,builtin,1,24,0.041667,0,20,0,0
+quantity,context,23,24,0.958333,2,0,22,0
